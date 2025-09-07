@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Ecommerce", "Ecommerce\Ecommerce.csproj", "{B9B5DE0A-B8D3-4AA8-8F5A-1EFD895B35A6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Core", "Core\Core.csproj", "{816BD464-8049-4FE0-8ECF-A16C4AC82CB1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "InfraStructure", "InfraStructure\InfraStructure.csproj", "{1D1FFD28-C4DA-4236-8C0E-5AB6EF1C94ED}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B9B5DE0A-B8D3-4AA8-8F5A-1EFD895B35A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B9B5DE0A-B8D3-4AA8-8F5A-1EFD895B35A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B9B5DE0A-B8D3-4AA8-8F5A-1EFD895B35A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B9B5DE0A-B8D3-4AA8-8F5A-1EFD895B35A6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{816BD464-8049-4FE0-8ECF-A16C4AC82CB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{816BD464-8049-4FE0-8ECF-A16C4AC82CB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{816BD464-8049-4FE0-8ECF-A16C4AC82CB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{816BD464-8049-4FE0-8ECF-A16C4AC82CB1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1D1FFD28-C4DA-4236-8C0E-5AB6EF1C94ED}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1D1FFD28-C4DA-4236-8C0E-5AB6EF1C94ED}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1D1FFD28-C4DA-4236-8C0E-5AB6EF1C94ED}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1D1FFD28-C4DA-4236-8C0E-5AB6EF1C94ED}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8C1B115E-2B1A-4453-AB47-29F58AF10AD1}
+	EndGlobalSection
+EndGlobal
